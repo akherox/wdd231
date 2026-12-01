@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brazil Parks Guide | Explore Brazil's National Parks</title>
+  <meta name="description"
+    content="Discover Brazil's national parks, from Amazon rainforest and Pantanal wetlands to Atlantic Forest waterfalls, and plan your next nature trip.">
+  <meta name="author" content="Bryan Bravo">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Brazil Parks Guide | Explore Brazil's National Parks">
+  <meta property="og:description"
+    content="Discover Brazil's national parks, from Amazon rainforest and Pantanal wetlands to Atlantic Forest waterfalls.">
+  <meta property="og:image" content="https://akherox.github.io/wdd231/final/images/hero-lencois.jpg">
+  <meta property="og:url" content="https://akherox.github.io/wdd231/final/index.html">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+  <script type="module" src="scripts/home.mjs"></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="images/favicon.svg" alt="" width="40" height="40">
+      <span>Brazil Parks Guide</span>
+    </a>
+    <button id="menu-button" class="menu-button" type="button" aria-label="Open navigation menu"
+      aria-expanded="false" aria-controls="main-nav"></button>
+    <nav id="main-nav" class="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+        <li><a href="parks.html">Parks</a></li>
+        <li><a href="plan.html">Plan a Visit</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Explore the National Parks of Brazil</h1>
+        <p>From the dunes of Lençóis Maranhenses to the flooded forests of the Amazon, Brazil protects some of the
+          most diverse landscapes on the planet. Find a park, learn what makes it special, and plan your visit.</p>
+        <a class="button" href="parks.html">Browse All Parks</a>
+      </div>
+      <img src="images/hero-lencois.jpg" alt="White sand dunes and blue lagoons in Lençóis Maranhenses National Park"
+        width="800" height="533" fetchpriority="high">
+    </section>
+
+    <section aria-label="Visit message">
+      <p id="visit-message" class="visit-message"></p>
+    </section>
+
+    <section>
+      <h2>Parks by Biome</h2>
+      <p class="section-intro">Brazil has six land biomes and a long coast. This guide groups each park by the
+        landscape it protects.</p>
+      <ul id="biome-list" class="biome-list"></ul>
+    </section>
+
+    <section>
+      <h2>Featured Parks</h2>
+      <p class="section-intro">Three parks picked at random each time you open this page.</p>
+      <div id="featured-parks" class="card-grid"></div>
+    </section>
+
+    <section class="cta">
+      <h2>Ready for an Adventure?</h2>
+      <p>Tell us which park you want to visit and we will help you prepare.</p>
+      <a class="button" href="plan.html">Plan a Visit</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <p>&copy; <span id="year"></span> Brazil Parks Guide · Bryan Bravo</p>
+      <p><a href="attributions.html">Attributions</a></p>
+      <p>Last modified: <span id="last-modified"></span></p>
+    </div>
+  </footer>
+</body>
+
+</html>
