@@ -176,10 +176,10 @@ main > section {
 .visit-message {
   margin: 0;
   padding: 1rem 1.25rem;
+  text-align: center;
   background: var(--surface);
-  border-left: 6px solid var(--accent);
+  border: 1px solid var(--border);
   border-radius: var(--radius);
-  box-shadow: var(--shadow);
 }
 
 .biome-list {
