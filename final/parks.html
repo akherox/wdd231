@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>All Parks | Brazil Parks Guide</title>
+  <meta name="description"
+    content="Browse 20 national parks in Brazil, filter them by biome, save your favorites, and see details about each park.">
+  <meta name="author" content="Bryan Bravo">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="All Parks | Brazil Parks Guide">
+  <meta property="og:description"
+    content="Browse 20 national parks in Brazil, filter them by biome, and save your favorites.">
+  <meta property="og:image" content="https://akherox.github.io/wdd231/final/images/iguacu.jpg">
+  <meta property="og:url" content="https://akherox.github.io/wdd231/final/parks.html">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+  <script type="module" src="scripts/parks.mjs"></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="images/favicon.svg" alt="" width="40" height="40">
+      <span>Brazil Parks Guide</span>
+    </a>
+    <button id="menu-button" class="menu-button" type="button" aria-label="Open navigation menu"
+      aria-expanded="false" aria-controls="main-nav"></button>
+    <nav id="main-nav" class="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="parks.html" class="active" aria-current="page">Parks</a></li>
+        <li><a href="plan.html">Plan a Visit</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Brazil's National Parks</h1>
+    <p class="section-intro">Filter the parks by biome, open a park to read more about it, and tap the star to save
+      your favorites. Your choices are remembered the next time you visit.</p>
+
+    <div id="filter-bar" class="filter-bar" role="group" aria-label="Filter parks by biome"></div>
+    <p id="result-count" class="result-count" aria-live="polite"></p>
+
+    <div id="park-grid" class="card-grid"></div>
+  </main>
+
+  <dialog id="park-modal" class="park-modal" aria-labelledby="modal-title">
+    <button id="modal-close" class="modal-close" type="button" aria-label="Close park details">✕</button>
+    <div id="modal-content"></div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <p>&copy; <span id="year"></span> Brazil Parks Guide · Bryan Bravo</p>
+      <p><a href="attributions.html">Attributions</a></p>
+      <p>Last modified: <span id="last-modified"></span></p>
+    </div>
+  </footer>
+</body>
+
+</html>

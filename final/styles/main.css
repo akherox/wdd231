@@ -240,8 +240,146 @@ main > section {
   padding: 1rem 1.25rem 1.25rem;
 }
 
+.park-card-body h2,
+.park-card-body h3 {
+  font-size: 1.2rem;
+}
+
 .park-card-body p {
   margin: 0;
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1.5rem 0 1rem;
+}
+
+.filter-button {
+  min-height: 44px;
+  padding: 0.5rem 1rem;
+  font: inherit;
+  color: var(--green-dark);
+  background: var(--surface);
+  border: 1px solid var(--green-dark);
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.filter-button:hover,
+.filter-button:focus-visible {
+  background: #e8efe5;
+}
+
+.filter-button[aria-pressed="true"] {
+  color: #ffffff;
+  background: var(--green-dark);
+}
+
+.result-count {
+  margin: 0 0 1rem;
+  color: var(--muted);
+}
+
+.card-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: auto;
+  padding-top: 1rem;
+}
+
+.favorite-button {
+  width: 44px;
+  height: 44px;
+  font-size: 1.5rem;
+  line-height: 1;
+  color: var(--accent);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.favorite-button[aria-pressed="true"] {
+  background: #fdf3e7;
+  border-color: var(--accent);
+}
+
+.empty-message {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 2rem 1rem;
+  text-align: center;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.park-modal {
+  width: min(92vw, 30rem);
+  max-height: 90vh;
+  padding: 0;
+  color: var(--text);
+  border: none;
+  border-radius: var(--radius);
+  box-shadow: 0 10px 40px rgb(0 0 0 / 0.3);
+}
+
+.park-modal::backdrop {
+  background: rgb(0 0 0 / 0.6);
+}
+
+.park-modal img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.modal-close {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  width: 44px;
+  height: 44px;
+  font-size: 1.2rem;
+  color: var(--green-dark);
+  background: #ffffff;
+  border: none;
+  border-radius: 50%;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+}
+
+.modal-body {
+  padding: 1.25rem 1.5rem 1.5rem;
+}
+
+.modal-highlight {
+  font-weight: 700;
+  color: var(--accent-dark);
+}
+
+.park-facts {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem 1rem;
+  margin: 1rem 0 0;
+  padding: 1rem;
+  background: var(--sand);
+  border-radius: 0.5rem;
+}
+
+.park-facts dt {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.park-facts dd {
+  margin: 0;
+  font-weight: 700;
 }
 
 .cta {
