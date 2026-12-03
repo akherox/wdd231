@@ -1,0 +1,48 @@
+@media (min-width: 48em) {
+  .menu-button {
+    display: none;
+  }
+
+  .main-nav {
+    display: block;
+    width: auto;
+  }
+
+  .main-nav ul {
+    display: flex;
+    gap: 0.5rem;
+    margin: 0;
+  }
+
+  .hero {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .biome-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .form-row,
+  .plan-summary {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .plan-form {
+    padding: 2rem;
+  }
+
+  .footer-content {
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+  }
+}
+
+@media (min-width: 64em) {
+  .biome-list {
+    grid-template-columns: repeat(6, 1fr);
+  }
+
+  .plan-layout {
+    grid-template-columns: 2fr 1fr;
+  }
+}

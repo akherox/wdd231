@@ -8,7 +8,7 @@
   --accent-dark: #92400e;
   --border: #d6d3c4;
   --radius: 0.75rem;
-  --shadow: 0 2px 8px rgb(0 0 0 / 0.08);
+  --shadow: 0 2px 8px #00000014;
   --heading-font: "Lora", Georgia, serif;
   --body-font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
@@ -75,7 +75,7 @@ a {
   height: 44px;
   font-size: 1.4rem;
   color: #ffffff;
-  background: none;
+  background: transparent;
   border: 2px solid #ffffff;
   border-radius: 0.4rem;
   cursor: pointer;
@@ -114,7 +114,7 @@ a {
 
 .main-nav a:hover,
 .main-nav a:focus-visible {
-  background: rgb(255 255 255 / 0.15);
+  background: #ffffff26;
 }
 
 .main-nav a.active {
@@ -325,11 +325,11 @@ main > section {
   color: var(--text);
   border: none;
   border-radius: var(--radius);
-  box-shadow: 0 10px 40px rgb(0 0 0 / 0.3);
+  box-shadow: 0 10px 40px #0000004d;
 }
 
 .park-modal::backdrop {
-  background: rgb(0 0 0 / 0.6);
+  background: #00000099;
 }
 
 .park-modal img {
@@ -549,53 +549,4 @@ main > section {
 
 .site-footer a {
   color: #ffffff;
-}
-
-@media (min-width: 48em) {
-  .menu-button {
-    display: none;
-  }
-
-  .main-nav {
-    display: block;
-    width: auto;
-  }
-
-  .main-nav ul {
-    display: flex;
-    gap: 0.5rem;
-    margin: 0;
-  }
-
-  .hero {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .biome-list {
-    grid-template-columns: repeat(3, 1fr);
-  }
-
-  .form-row,
-  .plan-summary {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .plan-form {
-    padding: 2rem;
-  }
-
-  .footer-content {
-    grid-template-columns: repeat(3, 1fr);
-    align-items: center;
-  }
-}
-
-@media (min-width: 64em) {
-  .biome-list {
-    grid-template-columns: repeat(6, 1fr);
-  }
-
-  .plan-layout {
-    grid-template-columns: 2fr 1fr;
-  }
 }

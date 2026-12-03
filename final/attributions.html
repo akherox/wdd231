@@ -13,76 +13,102 @@
   <meta property="og:image" content="https://akherox.github.io/wdd231/final/images/hero-lencois.jpg">
   <meta property="og:url" content="https://akherox.github.io/wdd231/final/attributions.html">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/larger.css">
+  <script type="module" src="scripts/attributions.mjs"></script>
 </head>
 
 <body>
-  <header>
-    <p><a href="index.html">Back to Brazil Parks Guide</a></p>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="images/favicon.svg" alt="" width="40" height="40">
+      <span>Brazil Parks Guide</span>
+    </a>
+    <button id="menu-button" class="menu-button" type="button" aria-label="Open navigation menu"
+      aria-expanded="false" aria-controls="main-nav"></button>
+    <nav id="main-nav" class="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="parks.html">Parks</a></li>
+        <li><a href="plan.html">Plan a Visit</a></li>
+      </ul>
+    </nav>
   </header>
 
   <main>
     <h1>Attributions</h1>
 
-    <h2>Information Sources</h2>
-    <ul>
-      <li>Park facts were based on <a href="https://www.gov.br/icmbio/">ICMBio (Chico Mendes Institute for Biodiversity
-          Conservation)</a> and the English Wikipedia articles about each park.</li>
-      <li>World Heritage information: <a href="https://whc.unesco.org/">UNESCO World Heritage Centre</a>.</li>
-    </ul>
+    <section>
+      <h2>Information Sources</h2>
+      <ul>
+        <li>Park facts were based on <a href="https://www.gov.br/icmbio/">ICMBio (Chico Mendes Institute for Biodiversity
+            Conservation)</a> and the English Wikipedia articles about each park.</li>
+        <li>World Heritage information: <a href="https://whc.unesco.org/">UNESCO World Heritage Centre</a>.</li>
+      </ul>
+    </section>
 
-    <h2>Images</h2>
-    <p>All photos come from <a href="https://commons.wikimedia.org/">Wikimedia Commons</a>. They were cropped and
-      resized for the web.</p>
-    <ul>
-      <li>Iguaçu Falls, by Enaldo Valadares, <a href="https://commons.wikimedia.org/wiki/File:Iguazu_Cataratas2.jpg">CC
-          BY-SA 3.0</a></li>
-      <li>Lençóis Maranhenses (also used on the home page), by Julius Dadalti, <a
-          href="https://commons.wikimedia.org/wiki/File:Len%C3%A7%C3%B3is_Maranhenses_2018.jpg">CC BY-SA 4.0</a></li>
-      <li>Chapada Diamantina, by roney, <a href="https://commons.wikimedia.org/wiki/File:Chapada_diamantina.jpg">CC BY
-          2.0</a></li>
-      <li>Chapada dos Veadeiros, by MTur Destinos, <a
-          href="https://commons.wikimedia.org/wiki/File:ChapadaVeadeiros,_Alto_Paraiso_GO.jpg">Public domain</a></li>
-      <li>Fernando de Noronha, by Tiago Scharfy, <a
-          href="https://commons.wikimedia.org/wiki/File:Ba%C3%ADa_dos_Porcos_-_Fernando_de_Noronha_(32811749914).jpg">CC
-          BY 2.0</a></li>
-      <li>Itatiaia, by mlleCervilla, <a
-          href="https://commons.wikimedia.org/wiki/File:Bela_vista_no_Parque_Nacional_do_Itatiaia.JPG">CC BY-SA 3.0</a>
-      </li>
-      <li>Serra dos Órgãos, by Carlos Perez Couto, <a
-          href="https://commons.wikimedia.org/wiki/File:Amanhecer_no_Hercules_--.jpg">CC BY-SA 3.0</a></li>
-      <li>Tijuca Forest, by Halley Pacheco de Oliveira, <a
-          href="https://commons.wikimedia.org/wiki/File:Floresta_da_Tijuca_60.jpg">CC BY-SA 3.0</a></li>
-      <li>Véu de Noiva waterfall, Chapada dos Guimarães, by Jeff Belmonte, <a
-          href="https://commons.wikimedia.org/wiki/File:Cachoeira_V%C3%A9u_de_Noiva.jpg">CC BY 2.0</a></li>
-      <li>Jericoacoara, by Allan Ferreira, <a
-          href="https://commons.wikimedia.org/wiki/File:2010._Jijoca_de_Jericoacoara_(CE)_(3).JPG">CC BY-SA 3.0</a></li>
-      <li>Serra da Capivara, by Diego Rego Monteiro, <a
-          href="https://commons.wikimedia.org/wiki/File:Canoas_-_Vale_Verde.JPG">CC BY-SA 3.0</a></li>
-      <li>Itaimbezinho Canyon, Aparados da Serra, by Valdiney Pimenta, <a
-          href="https://commons.wikimedia.org/wiki/File:Itaimb%C3%A9zinho_Canyon_2006.jpg">CC BY 2.0</a></li>
-      <li>Macaws in Emas National Park, by Luciano Thomazelli, <a
-          href="https://commons.wikimedia.org/wiki/File:Araras_Pq_Emas.JPG">CC BY-SA 3.0</a></li>
-      <li>Jaú National Park, by Diego Lezama, <a href="https://commons.wikimedia.org/wiki/File:Jau_National_Park.jpg">CC
-          BY-SA 4.0</a></li>
-      <li>Cuiabá River, Pantanal, by Eduardo P, <a
-          href="https://commons.wikimedia.org/wiki/File:Cuiab%C3%A1_River_06.JPG">Public domain</a></li>
-      <li>Casca d'Anta waterfall, Serra da Canastra, by MARCIO VIRTUAL, <a
-          href="https://commons.wikimedia.org/wiki/File:Cachoeira_da_Casca_d%27Anta_-_2014-02-10.jpg">CC BY-SA 3.0</a>
-      </li>
-      <li>Abrolhos Archipelago, by Butterfly voyages - Serge Ouachée, <a
-          href="https://commons.wikimedia.org/wiki/File:Archipel_de_Abrolhos1.jpg">CC BY-SA 3.0</a></li>
-      <li>Serra do Cipó, by upslon, <a
-          href="https://commons.wikimedia.org/wiki/File:Parque_Nacional_da_Serra_do_Cip%C3%B3_(32099569004).jpg">CC BY
-          2.0</a></li>
-      <li>Oyapock River falls, Tumucumaque, by Arria Belli, <a
-          href="https://commons.wikimedia.org/wiki/File:Oyapock_maripa_falls_tree.jpg">CC BY 2.5</a></li>
-      <li>Pico da Neblina, by Robson Esteves Czaban, <a
-          href="https://commons.wikimedia.org/wiki/File:Pico_da_Neblina.jpg">CC BY 3.0</a></li>
-    </ul>
+    <section>
+      <h2>Images</h2>
+      <p>All photos come from <a href="https://commons.wikimedia.org/">Wikimedia Commons</a>. They were cropped and
+        resized for the web.</p>
+      <ul>
+        <li>Iguaçu Falls, by Enaldo Valadares, <a href="https://commons.wikimedia.org/wiki/File:Iguazu_Cataratas2.jpg">CC
+            BY-SA 3.0</a></li>
+        <li>Lençóis Maranhenses (also used on the home page), by Julius Dadalti, <a
+            href="https://commons.wikimedia.org/wiki/File:Len%C3%A7%C3%B3is_Maranhenses_2018.jpg">CC BY-SA 4.0</a></li>
+        <li>Chapada Diamantina, by roney, <a href="https://commons.wikimedia.org/wiki/File:Chapada_diamantina.jpg">CC BY
+            2.0</a></li>
+        <li>Chapada dos Veadeiros, by MTur Destinos, <a
+            href="https://commons.wikimedia.org/wiki/File:ChapadaVeadeiros,_Alto_Paraiso_GO.jpg">Public domain</a></li>
+        <li>Fernando de Noronha, by Tiago Scharfy, <a
+            href="https://commons.wikimedia.org/wiki/File:Ba%C3%ADa_dos_Porcos_-_Fernando_de_Noronha_(32811749914).jpg">CC
+            BY 2.0</a></li>
+        <li>Itatiaia, by mlleCervilla, <a
+            href="https://commons.wikimedia.org/wiki/File:Bela_vista_no_Parque_Nacional_do_Itatiaia.JPG">CC BY-SA 3.0</a>
+        </li>
+        <li>Serra dos Órgãos, by Carlos Perez Couto, <a
+            href="https://commons.wikimedia.org/wiki/File:Amanhecer_no_Hercules_--.jpg">CC BY-SA 3.0</a></li>
+        <li>Tijuca Forest, by Halley Pacheco de Oliveira, <a
+            href="https://commons.wikimedia.org/wiki/File:Floresta_da_Tijuca_60.jpg">CC BY-SA 3.0</a></li>
+        <li>Véu de Noiva waterfall, Chapada dos Guimarães, by Jeff Belmonte, <a
+            href="https://commons.wikimedia.org/wiki/File:Cachoeira_V%C3%A9u_de_Noiva.jpg">CC BY 2.0</a></li>
+        <li>Jericoacoara, by Allan Ferreira, <a
+            href="https://commons.wikimedia.org/wiki/File:2010._Jijoca_de_Jericoacoara_(CE)_(3).JPG">CC BY-SA 3.0</a></li>
+        <li>Serra da Capivara, by Diego Rego Monteiro, <a
+            href="https://commons.wikimedia.org/wiki/File:Canoas_-_Vale_Verde.JPG">CC BY-SA 3.0</a></li>
+        <li>Itaimbezinho Canyon, Aparados da Serra, by Valdiney Pimenta, <a
+            href="https://commons.wikimedia.org/wiki/File:Itaimb%C3%A9zinho_Canyon_2006.jpg">CC BY 2.0</a></li>
+        <li>Macaws in Emas National Park, by Luciano Thomazelli, <a
+            href="https://commons.wikimedia.org/wiki/File:Araras_Pq_Emas.JPG">CC BY-SA 3.0</a></li>
+        <li>Jaú National Park, by Diego Lezama, <a href="https://commons.wikimedia.org/wiki/File:Jau_National_Park.jpg">CC
+            BY-SA 4.0</a></li>
+        <li>Cuiabá River, Pantanal, by Eduardo P, <a
+            href="https://commons.wikimedia.org/wiki/File:Cuiab%C3%A1_River_06.JPG">Public domain</a></li>
+        <li>Casca d'Anta waterfall, Serra da Canastra, by MARCIO VIRTUAL, <a
+            href="https://commons.wikimedia.org/wiki/File:Cachoeira_da_Casca_d%27Anta_-_2014-02-10.jpg">CC BY-SA 3.0</a>
+        </li>
+        <li>Abrolhos Archipelago, by Butterfly voyages - Serge Ouachée, <a
+            href="https://commons.wikimedia.org/wiki/File:Archipel_de_Abrolhos1.jpg">CC BY-SA 3.0</a></li>
+        <li>Serra do Cipó, by upslon, <a
+            href="https://commons.wikimedia.org/wiki/File:Parque_Nacional_da_Serra_do_Cip%C3%B3_(32099569004).jpg">CC BY
+            2.0</a></li>
+        <li>Oyapock River falls, Tumucumaque, by Arria Belli, <a
+            href="https://commons.wikimedia.org/wiki/File:Oyapock_maripa_falls_tree.jpg">CC BY 2.5</a></li>
+        <li>Pico da Neblina, by Robson Esteves Czaban, <a
+            href="https://commons.wikimedia.org/wiki/File:Pico_da_Neblina.jpg">CC BY 3.0</a></li>
+      </ul>
+    </section>
   </main>
 
-  <footer>
-    <p>&copy; 2026 Brazil Parks Guide · Bryan Bravo</p>
+  <footer class="site-footer">
+    <div class="footer-content">
+      <p>&copy; <span id="year"></span> Brazil Parks Guide · Bryan Bravo</p>
+      <p><a href="attributions.html">Attributions</a></p>
+      <p>Last modified: <span id="last-modified"></span></p>
+    </div>
   </footer>
 </body>
 
