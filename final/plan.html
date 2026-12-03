@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plan a Visit | Brazil Parks Guide</title>
+  <meta name="description"
+    content="Plan your trip to a Brazilian national park. Choose a park, a date, and your group size, and get ready for your adventure.">
+  <meta name="author" content="Bryan Bravo">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Plan a Visit | Brazil Parks Guide">
+  <meta property="og:description"
+    content="Plan your trip to a Brazilian national park. Choose a park, a date, and your group size.">
+  <meta property="og:image" content="https://akherox.github.io/wdd231/final/images/chapada-dos-veadeiros.jpg">
+  <meta property="og:url" content="https://akherox.github.io/wdd231/final/plan.html">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+  <script type="module" src="scripts/plan.mjs"></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="images/favicon.svg" alt="" width="40" height="40">
+      <span>Brazil Parks Guide</span>
+    </a>
+    <button id="menu-button" class="menu-button" type="button" aria-label="Open navigation menu"
+      aria-expanded="false" aria-controls="main-nav"></button>
+    <nav id="main-nav" class="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="parks.html">Parks</a></li>
+        <li><a href="plan.html" class="active" aria-current="page">Plan a Visit</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Plan Your Visit</h1>
+    <p class="section-intro">Fill out the form to build your trip plan. Fields marked with * are required.</p>
+
+    <div class="plan-layout">
+      <form class="plan-form" action="thanks.html" method="get">
+        <fieldset>
+          <legend>About You</legend>
+          <div class="form-row">
+            <label>First Name *
+              <input type="text" name="firstName" autocomplete="given-name" required minlength="2"
+                pattern="[A-Za-zÀ-ÿ' \-]{2,}" title="Use letters, spaces, apostrophes, or hyphens (at least 2).">
+            </label>
+            <label>Last Name *
+              <input type="text" name="lastName" autocomplete="family-name" required minlength="2"
+                pattern="[A-Za-zÀ-ÿ' \-]{2,}" title="Use letters, spaces, apostrophes, or hyphens (at least 2).">
+            </label>
+          </div>
+          <label>Email *
+            <input type="email" name="email" autocomplete="email" required placeholder="name@example.com">
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your Trip</legend>
+          <label>Park *
+            <select id="park-select" name="park" required>
+              <option value="">Choose a park</option>
+            </select>
+          </label>
+          <div class="form-row">
+            <label>Arrival Date *
+              <input id="visit-date" type="date" name="visitDate" required>
+            </label>
+            <label>Group Size *
+              <input type="number" name="groupSize" required min="1" max="30" value="2">
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Experience Level *</legend>
+          <label class="choice"><input type="radio" name="experience" value="Beginner" required> Beginner: short
+            and easy trails</label>
+          <label class="choice"><input type="radio" name="experience" value="Intermediate"> Intermediate: day
+            hikes</label>
+          <label class="choice"><input type="radio" name="experience" value="Advanced"> Advanced: multi-day
+            treks</label>
+        </fieldset>
+
+        <label>Questions or Special Needs
+          <textarea name="notes" rows="4" maxlength="500"></textarea>
+        </label>
+
+        <input id="timestamp" type="hidden" name="timestamp">
+        <button class="button" type="submit">Create My Plan</button>
+      </form>
+
+      <aside class="plan-tips">
+        <h2>Before You Go</h2>
+        <ul>
+          <li>Check the official park page for opening hours and entrance fees.</li>
+          <li>Many trails, such as those in Chapada dos Veadeiros, require a local guide.</li>
+          <li>Bring water, sunscreen, and insect repellent, especially in the Cerrado and Pantanal.</li>
+          <li>Fernando de Noronha limits the number of visitors, so book early.</li>
+          <li>Leave no trace: take all your trash with you.</li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <p>&copy; <span id="year"></span> Brazil Parks Guide · Bryan Bravo</p>
+      <p><a href="attributions.html">Attributions</a></p>
+      <p>Last modified: <span id="last-modified"></span></p>
+    </div>
+  </footer>
+</body>
+
+</html>

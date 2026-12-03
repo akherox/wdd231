@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trip Plan Received | Brazil Parks Guide</title>
+  <meta name="description" content="Your national park trip plan was received. Review the details you sent to Brazil Parks Guide.">
+  <meta name="author" content="Bryan Bravo">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Trip Plan Received | Brazil Parks Guide">
+  <meta property="og:description" content="Review the details of your national park trip plan.">
+  <meta property="og:image" content="https://akherox.github.io/wdd231/final/images/hero-lencois.jpg">
+  <meta property="og:url" content="https://akherox.github.io/wdd231/final/thanks.html">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+  <script type="module" src="scripts/thanks.mjs"></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="images/favicon.svg" alt="" width="40" height="40">
+      <span>Brazil Parks Guide</span>
+    </a>
+    <button id="menu-button" class="menu-button" type="button" aria-label="Open navigation menu"
+      aria-expanded="false" aria-controls="main-nav"></button>
+    <nav id="main-nav" class="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="parks.html">Parks</a></li>
+        <li><a href="plan.html">Plan a Visit</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="summary-card">
+      <h1 id="summary-title">Thank You!</h1>
+      <p id="summary-intro">Here is the trip plan you sent us.</p>
+      <dl id="plan-summary" class="plan-summary"></dl>
+      <div class="summary-actions">
+        <a class="button" href="parks.html">Explore More Parks</a>
+        <a class="secondary-link" href="plan.html">Plan another visit</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <p>&copy; <span id="year"></span> Brazil Parks Guide · Bryan Bravo</p>
+      <p><a href="attributions.html">Attributions</a></p>
+      <p>Last modified: <span id="last-modified"></span></p>
+    </div>
+  </footer>
+</body>
+
+</html>
