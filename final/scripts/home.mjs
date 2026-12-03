@@ -38,7 +38,7 @@ function displayBiomes(parks) {
 }
 
 function displayFeatured(parks) {
-  const featured = [...parks].sort(() => Math.random() - 0.5).slice(0, 3);
+  const featured = [...parks].sort(() => Math.random() - 0.5).slice(0, 4);
 
   document.querySelector('#featured-parks').innerHTML = featured
     .map((park) => `
